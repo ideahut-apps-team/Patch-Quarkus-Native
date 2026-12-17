@@ -22,7 +22,7 @@
 		<!-- ideahut -->
 		<version.aws-sdk-s3>1.12.793</version.aws-sdk-s3>
 		<version.commons-dbcp2>2.10.0</version.commons-dbcp2>
-		<version.fory>1.7.3</version.fory>
+		<version.fory>1.7.8</version.fory>
 		<version.hikari>7.0.2</version.hikari>
 		<version.htmlunit>4.11.1</version.htmlunit>
 		<version.jasperreports>6.21.5</version.jasperreports>

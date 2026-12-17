@@ -139,8 +139,12 @@ Berikut adalah daftar _build arguments_ __Native Image__ yang dibutuhkan, sesuai
     --initialize-at-run-time=net.ideahut.quarkus,
     --initialize-at-build-time=net.ideahut.quarkus.admin,
     --initialize-at-build-time=net.ideahut.quarkus.api,
+    --initialize-at-build-time=net.ideahut.quarkus.entity,
     --initialize-at-build-time=net.ideahut.quarkus.init,
+    --initialize-at-build-time=net.ideahut.quarkus.invoker,
+    --initialize-at-build-time=net.ideahut.quarkus.mapper,
     --initialize-at-build-time=net.ideahut.quarkus.object,
+    --initialize-at-build-time=net.ideahut.quarkus.rest,
     --initialize-at-build-time=net.ideahut.quarkus.support,
     ```
 * JACKSON 2
@@ -166,6 +170,7 @@ Berikut adalah daftar _build arguments_ __Native Image__ yang dibutuhkan, sesuai
     --initialize-at-run-time=org.jose4j,
     --initialize-at-run-time=oracle.jdbc.driver.AbstractShardingConnection,
     --initialize-at-run-time=org.hibernate.dialect.OracleOsonJacksonHelper$FactoryHolder,
+    --initialize-at-run-time=org.hibernate.dialect.type.internal.OracleOsonJacksonHelper$FactoryHolder,
     --initialize-at-run-time=org.hibernate.type.format.jakartajson.JakartaJsonIntegration,
     --initialize-at-run-time=org.hibernate.dialect.OracleOsonJdbcType,
     --initialize-at-run-time=org.hibernate.type.format.jakartajson,
@@ -175,12 +180,16 @@ Berikut adalah daftar _build arguments_ __Native Image__ yang dibutuhkan, sesuai
 * QUARTZ
     ```md
     --initialize-at-run-time=java.rmi.server.ObjID,
-    --initialize-at-run-time=sun.rmi.transport.ObjectTable,
-    --initialize-at-run-time=sun.rmi.transport.Transport,
-    --initialize-at-run-time=sun.rmi.transport.tcp.TCPEndpoint,
-    --initialize-at-run-time=sun.rmi.registry.RegistryImpl,
-    --initialize-at-run-time=sun.rmi.transport.DGCImpl,
-    --initialize-at-run-time=sun.rmi.transport.DGCClient,
+	--initialize-at-run-time=sun.rmi.transport.ObjectTable,
+	--initialize-at-run-time=sun.rmi.transport.Transport,
+	--initialize-at-run-time=sun.rmi.transport.tcp.TCPEndpoint,
+	--initialize-at-run-time=sun.rmi.registry.RegistryImpl,
+	--initialize-at-run-time=sun.rmi.transport.DGCImpl,
+	--initialize-at-run-time=sun.rmi.transport.DGCClient,
+    ```
+* JASPER REPORT
+    ```md
+    --initialize-at-run-time=net.sf.jasperreports.engine.export.JRXlsExporter,
     ```
 ##
 
