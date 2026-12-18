@@ -204,3 +204,4 @@ Berikut adalah daftar _build arguments_ __Native Image__ yang dibutuhkan, sesuai
 ### Template
 
 - [Quarkus 3x](https://github.com/ideahut-apps-team/Template-Quarkus-3x)
+- [Quarkus 4x](https://github.com/ideahut-apps-team/Template-Quarkus-4x)
